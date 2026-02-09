@@ -1,0 +1,27 @@
+{
+  "name": "flashmem",
+  "version-semver": "0.1.0",
+  "builtin-baseline": "4593002845e199f6dfb1243abb2c44e9bfb82221",
+  "dependencies": [
+    "fmt",
+    "spdlog",
+    "murmurhash",
+    "xxhash",
+    "boost-asio",
+    {
+      "name": "boost-lockfree",
+      "version>=": "1.90.0"
+    }
+  ],
+  "features": {
+    "test": {
+      "description": "Dependencies for testing",
+      "dependencies": [
+        {
+          "name": "catch2",
+          "version>=": "3.7.1"
+        }
+      ]
+    }
+  }
+}
